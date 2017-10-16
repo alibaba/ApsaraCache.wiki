@@ -13,3 +13,5 @@ Frequently Asked Questions
 * https://github.com/alibaba/ApsaraCache/wiki/frequently-ask-questions
 
 
+
+![](https://raw.githubusercontent.com/wiki/alibaba/ApsaraCache/IMG_0605.jpg)
