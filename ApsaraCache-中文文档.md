@@ -6,4 +6,4 @@ ApsaraCache的目标
 * 提供超稳定，性能优异，功能更丰富的产品。
 
 
-
+![](https://raw.githubusercontent.com/wiki/alibaba/ApsaraCache/IMG_0606.jpg)
