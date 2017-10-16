@@ -14,4 +14,4 @@ Frequently Asked Questions
 
 
 
-![](https://raw.githubusercontent.com/wiki/alibaba/ApsaraCache/IMG_0605.jpg)
+![](https://raw.githubusercontent.com/wiki/alibaba/ApsaraCache/IMG_0606.jpg)
