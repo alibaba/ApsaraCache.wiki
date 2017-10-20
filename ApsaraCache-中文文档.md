@@ -10,8 +10,12 @@ ApsaraCache如何支持memcache？
 * 使用说明
 
 
+
        在 redis.conf 的配置中增加 protocol memcache ，启动服务，这时redis就变成了一个可以支持多副本和持久化的memcache了。
 * 说明文档
+
+   https://github.com/alibaba/ApsaraCache/wiki/ApsaraCache_for_memcache_document
+
 
 ApsaraCache开源计划
 ------------------
