@@ -5,6 +5,10 @@ ApsaraCache的目标
 * 可以同时支持Redis和Memcached协议，从而实现对两种协议的支持。基于Redis实现Memcached，也赋予Memcached数据持久化和数据复制的能力。
 * 提供超稳定，性能优异，功能更丰富的产品。
 
+如何编译，使用ApsaraCache
+----------------
+* ApsaraCache的编译和使用与开源的redis相同：下载源代码，make 即可；[Debian/Ubuntu下安装 ApsaraCache](https://www.mf8.biz/ubuntu-install-apsaracache) 是@ivmm提供的在Debian/Ubuntu下的编译使用方式，感谢热心的@ivmm同学；
+
 ApsaraCache如何支持memcache？
 ------------------
 * 使用说明
