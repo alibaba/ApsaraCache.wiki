@@ -43,4 +43,4 @@ ApsaraCache开源计划
 
 
 
-![](https://raw.githubusercontent.com/wiki/alibaba/ApsaraCache/IMG_0606.jpg)
+![](https://raw.githubusercontent.com/wiki/alibaba/ApsaraCache/IMG_3587.JPG)
